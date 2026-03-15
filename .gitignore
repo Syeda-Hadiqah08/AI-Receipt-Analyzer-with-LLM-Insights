@@ -1,0 +1,12 @@
+# Secret keys — never upload these
+.env
+
+# Python virtual environment — too large for GitHub
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
