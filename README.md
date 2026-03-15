@@ -2,6 +2,8 @@
 
 An intelligent Streamlit web application that uses **Tesseract OCR** and **Google Gemini 2.5 Flash-Lite** to automatically extract items from grocery and retail receipts, categorise spending, detect anomalies, and deliver personalised AI-generated budgeting advice — all in seconds.
 
+**Live Streamlit App:** [AI-Receipt-Analyzer-with-LLM-Insights](https://ai-receipt-analyzer-with-llm-insights-zv3g7k6asrnvtgimmakm78.streamlit.app/)
+
 > 🎓 Built as: **SMIT Female Hackathon Project**
 
 ---
